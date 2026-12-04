@@ -113,35 +113,6 @@
 
 ---
 
-## 📊 GitHub Activity & Metrics
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=easikinc&theme=tokyonight" alt="Easik GitHub profile summary" width="100%" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=easikinc&theme=tokyonight" alt="Easik GitHub stats" width="49%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=easikinc&theme=tokyonight" alt="Easik top languages" width="49%" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=easikinc&theme=tokyonight&hide_border=true&border_radius=8" alt="Easik GitHub streak" width="70%" />
-
-</div>
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/easikinc" alt="Easik contribution graph" width="100%" />
-
-</div>
-
----
-
 ## Work With Easik
 
 Have a product idea, storefront build, or custom software requirement? Reach out directly:
