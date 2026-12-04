@@ -122,4 +122,4 @@ Have a product idea, storefront build, or custom software requirement? Reach out
 - 💼 **LinkedIn:** [linkedin.com/company/easik](https://linkedin.com/company/easik)
 - 🐦 **X (Twitter):** [@easikinc](https://x.com/easikinc)
 
-> *"Har Har Mahadev"* — Empowering businesses with strength, clarity, and innovation.
+> Empowering businesses with strength, clarity, and innovation.
